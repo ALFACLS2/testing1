@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rekrutmen Alfamart Cileungsi 2</title>
+    
+    <meta property="og:title" content="Karir Alfamart Cileungsi 2">
+    <meta property="og:description" content="Panduan resmi pendaftaran dan lamaran kerja Alfamart wilayah Cileungsi 2.">
+    <meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/8/82/Alfamart_logo.svg">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --alfa-red: #e21f26;
+            --alfa-yellow: #fef200;
+            --bg-gray: #f4f7f6;
+            --text-dark: #2d3436;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-gray);
+            color: var(--text-dark);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 450px;
+            background: white;
+            padding: 30px;
+            border-radius: 24px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+            text-align: center;
+        }
+
+        .header img {
+            width: 150px;
+            margin-bottom: 15px;
+        }
+
+        .header h1 {
+            font-size: 20px;
+            font-weight: 800;
+            color: var(--alfa-red);
+            margin-bottom: 5px;
+        }
+
+        .header p {
+            font-size: 14px;
+            color: #636e72;
+            margin-bottom: 25px;
+        }
+
+        .step-card {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 16px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+        }
+
+        /* Step 1: Register */
+        .btn-primary {
+            background-color: var(--alfa-red);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background-color: #c41a20;
+            transform: translateY(-2px);
+        }
+
+        /* Step 2: Apply */
+        .btn-secondary {
+            background-color: var(--alfa-yellow);
+            color: var(--text-dark);
+        }
+
+        .btn-secondary:hover {
+            background-color: #e5d900;
+            transform: translateY(-2px);
+        }
+
+        /* FAQ & Social */
+        .btn-outline {
+            border: 2px solid #dfe6e9;
+            color: #636e72;
+        }
+
+        .btn-outline:hover {
+            border-color: var(--alfa-red);
+            color: var(--alfa-red);
+        }
+
+        .footer {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+            font-size: 12px;
+            color: #b2bec3;
+        }
+
+        .social-icons {
+            margin-top: 10px;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .social-icons a img {
+            width: 20px;
+            opacity: 0.6;
+            transition: 0.3s;
+        }
+
+        .social-icons a:hover img {
+            opacity: 1;
+        }
+
+        span.step-number {
+            background: rgba(0,0,0,0.1);
+            padding: 2px 8px;
+            border-radius: 6px;
+            margin-right: 10px;
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Alfamart_logo.svg" alt="Alfamart Logo">
+        <h1>Career Guide</h1>
+        <p>Branch Cileungsi 2</p>
+    </div>
+
+    <div class="step-card">
+        <a href="https://alfakarir.alfamart.co.id/register" class="btn btn-primary">
+            <span class="step-number">1</span> Registrasi Akun
+        </a>
+        
+        <a href="https://alfakarir.alfamart.co.id/vacancy?filter=true&branch=cileungsi2&idb=ZlFwT3pUaVBqWmNQU2poOXVUazlnZz09" class="btn btn-secondary">
+            <span class="step-number">2</span> Melamar Pekerjaan
+        </a>
+
+        <a href="faq/faq.html" class="btn btn-outline">
+            Pertanyaan (FAQ)
+        </a>
+    </div>
+
+    <div class="footer">
+        <p>Official Recruitment Support</p>
+        <div class="social-icons">
+            <a href="https://www.tiktok.com/@rekrutmen_alfacileungsi2"><img src="https://cdn-icons-png.flaticon.com/512/3046/3046121.png" alt="TikTok"></a>
+            <a href="https://www.linkedin.com/in/anggoro404/"><img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn"></a>
+        </div>
+        <p style="margin-top: 10px;">&copy; 2026 REC CLS 2</p>
+    </div>
+</div>
+
+</body>
+</html>
